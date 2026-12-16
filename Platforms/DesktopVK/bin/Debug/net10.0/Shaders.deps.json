@@ -1,0 +1,177 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Shaders/1.0.0": {
+        "dependencies": {
+          "MonoGame.Framework.Native": "3.8.6.1",
+          "MonoGame.Runtime.Linux.Vulkan": "3.8.6.1",
+          "MonoGame.Runtime.Mac.Vulkan": "3.8.6.1",
+          "MonoGame.Runtime.Windows.Vulkan": "3.8.6.1",
+          "Opal.DesktopVK": "1.0.0"
+        },
+        "runtime": {
+          "Shaders.dll": {}
+        }
+      },
+      "ImGui.NET/1.91.6.1": {
+        "runtime": {
+          "lib/net8.0/ImGui.NET.dll": {
+            "assemblyVersion": "1.91.6.1",
+            "fileVersion": "1.91.6.1",
+            "localPath": "ImGui.NET.dll"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/linux-x64/native/libcimgui.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libcimgui.so"
+          },
+          "runtimes/osx/native/libcimgui.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx/native/libcimgui.dylib"
+          },
+          "runtimes/win-arm64/native/cimgui.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/cimgui.dll"
+          },
+          "runtimes/win-x64/native/cimgui.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/cimgui.dll"
+          },
+          "runtimes/win-x86/native/cimgui.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x86/native/cimgui.dll"
+          }
+        }
+      },
+      "MonoGame.Framework.Native/3.8.6.1": {
+        "runtime": {
+          "lib/netstandard2.1/MonoGame.Framework.dll": {
+            "assemblyVersion": "3.8.6.1",
+            "fileVersion": "3.8.6.1",
+            "localPath": "MonoGame.Framework.dll"
+          }
+        }
+      },
+      "MonoGame.Runtime.Linux.Vulkan/3.8.6.1": {
+        "runtimeTargets": {
+          "runtimes/linux-arm64/native/libmgruntime.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-arm64/native/libmgruntime.so"
+          },
+          "runtimes/linux-x64/native/libmgruntime.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/linux-x64/native/libmgruntime.so"
+          }
+        }
+      },
+      "MonoGame.Runtime.Mac.Vulkan/3.8.6.1": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libmgruntime.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/osx/native/libmgruntime.dylib"
+          }
+        }
+      },
+      "MonoGame.Runtime.Windows.Vulkan/3.8.6.1": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/mgruntime.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-arm64/native/mgruntime.dll"
+          },
+          "runtimes/win-x64/native/mgruntime.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0",
+            "localPath": "runtimes/win-x64/native/mgruntime.dll"
+          }
+        }
+      },
+      "Opal.DesktopVK/1.0.0": {
+        "dependencies": {
+          "ImGui.NET": "1.91.6.1",
+          "MonoGame.Framework.Native": "3.8.6.1",
+          "MonoGame.Runtime.Linux.Vulkan": "3.8.6.1",
+          "MonoGame.Runtime.Mac.Vulkan": "3.8.6.1",
+          "MonoGame.Runtime.Windows.Vulkan": "3.8.6.1"
+        },
+        "runtime": {
+          "Opal.DesktopVK.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Shaders/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ImGui.NET/1.91.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ph3j8pO6UM28PPJWP+5LEJSPVPkd8ivpVS8tRyY9b0IHn1HDIrMZ2o/FdiXaYW6YhNxMHmbevw6Jcfs+IDKi0Q==",
+      "path": "imgui.net/1.91.6.1",
+      "hashPath": "imgui.net.1.91.6.1.nupkg.sha512"
+    },
+    "MonoGame.Framework.Native/3.8.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fHR1QObbJO7HxR2drafxYPSlWf8SK3IdIRWm8IBl0+w6iKOMleqQ4a0F5KhfOAFNEMoHhuW2qFmh2a1t80Jy7A==",
+      "path": "monogame.framework.native/3.8.6.1",
+      "hashPath": "monogame.framework.native.3.8.6.1.nupkg.sha512"
+    },
+    "MonoGame.Runtime.Linux.Vulkan/3.8.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-pJfDo383ZiYynQ+IfIusNqjDnVvPZUJ09rT8TxD1Q6joftuA7zul7+BZfR/FP4DcLERsYZTJKinmfibDfgD/EA==",
+      "path": "monogame.runtime.linux.vulkan/3.8.6.1",
+      "hashPath": "monogame.runtime.linux.vulkan.3.8.6.1.nupkg.sha512"
+    },
+    "MonoGame.Runtime.Mac.Vulkan/3.8.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-dN16RZ2zRMlvl0JF3r81g1E81KX7Rl6ekXCjWn5f9TAGy2B8N5UBeetZpkOjuGEpwpj/wk6e1NK9JypO9s1tAw==",
+      "path": "monogame.runtime.mac.vulkan/3.8.6.1",
+      "hashPath": "monogame.runtime.mac.vulkan.3.8.6.1.nupkg.sha512"
+    },
+    "MonoGame.Runtime.Windows.Vulkan/3.8.6.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-prbc8TyY5A9M/880O7TTqaeL9qb9aVjzoq4HQbpaCbT35ffzCwlWEst8kV++L9WViXCTb0F8h4MplF/VD5e3Xw==",
+      "path": "monogame.runtime.windows.vulkan/3.8.6.1",
+      "hashPath": "monogame.runtime.windows.vulkan.3.8.6.1.nupkg.sha512"
+    },
+    "Opal.DesktopVK/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

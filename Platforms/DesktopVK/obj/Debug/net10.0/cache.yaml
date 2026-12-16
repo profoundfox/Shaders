@@ -1,0 +1,80 @@
+Content/BloomCombine.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.EffectImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.EffectProcessor
+    debugMode: Auto
+    defines: ''
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    BloomCombine.fx: 2026-12-13T15:32:48.0514296Z
+  outputs:
+    Content/BloomCombine.xnb: 2026-12-16T23:00:01.6485127Z
+Content/OldBloom.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.EffectImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.EffectProcessor
+    debugMode: Auto
+    defines: ''
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    OldBloom.fx: 2026-12-14T14:54:47.2525856Z
+  outputs:
+    Content/OldBloom.xnb: 2026-12-16T23:00:01.9976413Z
+Content/bitmap_font.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.TextureImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.TextureProcessor
+    colorKeyColor: 255,0,255,255
+    colorKeyEnabled: true
+    generateMipmaps: false
+    premultiplyAlpha: true
+    resizeToPowerOfTwo: false
+    makeSquare: false
+    textureFormat: Color
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    bitmap_font.png: 2026-06-12T20:07:23.8602637Z
+  outputs:
+    Content/bitmap_font.xnb: 2026-12-16T23:00:02.0190966Z
+Content/GaussianBlur.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.EffectImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.EffectProcessor
+    debugMode: Auto
+    defines: ''
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    GaussianBlur.fx: 2026-12-13T15:32:48.0523403Z
+  outputs:
+    Content/GaussianBlur.xnb: 2026-12-16T23:00:02.1061250Z
+Content/BloomExtract.xnb:
+  contentRoot: Content
+  shouldBuild: true
+  importer: !Microsoft.Xna.Framework.Content.Pipeline.EffectImporter
+    version: 3.8.6.1
+  processor: !Microsoft.Xna.Framework.Content.Pipeline.Processors.EffectProcessor
+    debugMode: Auto
+    defines: ''
+    version: 3.8.6.1
+  compressContent: false
+  graphicsProfile: HiDef
+  dependencies:
+    BloomExtract.fx: 2026-12-13T15:32:48.0518874Z
+  outputs:
+    Content/BloomExtract.xnb: 2026-12-16T23:00:02.1808131Z

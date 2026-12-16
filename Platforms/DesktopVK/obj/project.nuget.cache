@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "dgSpecHash": "b6VaxeKStGc=",
+  "success": true,
+  "projectFilePath": "/Users/nilslauvstad/Git/Shaders/Platforms/DesktopVK/Shaders.DesktopVK.csproj",
+  "expectedPackageFiles": [
+    "/Users/nilslauvstad/.nuget/packages/imgui.net/1.91.6.1/imgui.net.1.91.6.1.nupkg.sha512",
+    "/Users/nilslauvstad/.nuget/packages/monogame.framework.native/3.8.6.1/monogame.framework.native.3.8.6.1.nupkg.sha512",
+    "/Users/nilslauvstad/.nuget/packages/monogame.runtime.linux.vulkan/3.8.6.1/monogame.runtime.linux.vulkan.3.8.6.1.nupkg.sha512",
+    "/Users/nilslauvstad/.nuget/packages/monogame.runtime.mac.vulkan/3.8.6.1/monogame.runtime.mac.vulkan.3.8.6.1.nupkg.sha512",
+    "/Users/nilslauvstad/.nuget/packages/monogame.runtime.windows.vulkan/3.8.6.1/monogame.runtime.windows.vulkan.3.8.6.1.nupkg.sha512"
+  ],
+  "logs": []
+}
